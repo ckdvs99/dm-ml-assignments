@@ -34,7 +34,7 @@ No datasets are included. You need:
 
 - Notebooks 1 and 3 are the notebooks as submitted, with outputs.
 - Notebook 2 holds the code and printed results from the notebook in my Colab; its code matches the page saved at submission, and the decision-tree figure is the one in the submitted PDF.
-- Notebook 4 was rebuilt from the HTML export that was submitted, because the original `.ipynb` was not available. Code and outputs are unchanged; section headings were re-typed.
+- Notebook 4 was rebuilt from the HTML export that was submitted. Its code cells and discussion text match the original Colab notebook, and the outputs are the ones in the submitted export.
 - Longer assignment prompt text has been replaced with short headings; some short task statements remain as code comments and as headings above written answers. Figures that only displayed images from third-party datasets (MRI samples, Olivetti faces) and long training logs were removed.
 - In notebook 3, questions 3 and 4 were revisions of starter notebooks provided by the course. About 10 of the 72 code lines in question 4 are unchanged from the starter. The face-recognition starter adapted code from a public Kaggle notebook (`serkanpeldek/face-recognition-on-olivetti-dataset`), as the first code cell of that section notes.
 
