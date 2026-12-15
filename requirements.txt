@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+nltk
+tensorflow
+pillow
+opencv-python
+kaggle
+requests
+notebook
