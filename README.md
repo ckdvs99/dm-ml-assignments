@@ -11,7 +11,7 @@ Four assignment notebooks from CAP 6673 (Data Mining and Machine Learning), writ
 | `03_regression_and_neural_networks.ipynb` | Heart-failure mortality regression; decision boundaries on two-moons; face classification on Olivetti faces | Linear and ridge regression; multi-layer perceptrons of different sizes | Linear and ridge both reach R² of about 0.265. On Olivetti, one hidden layer of 500 nodes gives 0.98 cross-validated accuracy, against 0.59 for 10 nodes. |
 | `04_alzheimers_mri_classification.ipynb` | Classify Alzheimer's stage from MRI slices (4 classes) | A dense network and a CNN in Keras with augmentation and class weights | CNN 0.49 test accuracy, dense network 0.34 (it predicts a single class) |
 
-The numbers are the ones printed in the notebooks as submitted. The last two results are weak, and the notebooks' own discussion sections say why.
+The numbers are the ones printed in the saved notebooks. The last two results are weak, and the notebooks' own discussion sections say why.
 
 ## How to run
 
@@ -33,10 +33,10 @@ No datasets are included. You need:
 ## Provenance
 
 - Notebooks 1 and 3 are the notebooks as submitted, with outputs.
-- Notebook 2 holds the code and printed results of the submitted notebook. The decision-tree figure is not included; re-run the cell to draw it.
+- Notebook 2 holds the code and printed results from the notebook in my Colab; its code matches the page saved at submission, and the decision-tree figure is the one in the submitted PDF.
 - Notebook 4 was rebuilt from the HTML export that was submitted, because the original `.ipynb` was not available. Code and outputs are unchanged; section headings were re-typed.
-- Assignment prompt text has been replaced with short headings. Figures that only displayed images from third-party datasets (MRI samples, Olivetti faces) and long training logs were removed.
-- In notebook 3, questions 3 and 4 were revisions of starter notebooks provided by the course. The face-recognition starter adapted code from a public Kaggle notebook (`serkanpeldek/face-recognition-on-olivetti-dataset`), as the first code cell of that section notes.
+- Longer assignment prompt text has been replaced with short headings; some short task statements remain as code comments and as headings above written answers. Figures that only displayed images from third-party datasets (MRI samples, Olivetti faces) and long training logs were removed.
+- In notebook 3, questions 3 and 4 were revisions of starter notebooks provided by the course. About 10 of the 72 code lines in question 4 are unchanged from the starter. The face-recognition starter adapted code from a public Kaggle notebook (`serkanpeldek/face-recognition-on-olivetti-dataset`), as the first code cell of that section notes.
 
 ## Licence
 
